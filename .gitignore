@@ -1,0 +1,88 @@
+# Create .gitignore file
+@'
+# ─────────────────────────────────────────────────────
+# 🔹 Python Artifacts (EXCLUDE THESE)
+# ─────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.so
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# ─────────────────────────────────────────────────────
+# 🔹 Virtual Environments
+# ─────────────────────────────────────────────────────
+venv/
+ENV/
+env/
+.venv/
+*.env
+
+# ─────────────────────────────────────────────────────
+# 🔹 IDE & Editor Files
+# ─────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# ─────────────────────────────────────────────────────
+# 🔹 OS System Files
+# ─────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ─────────────────────────────────────────────────────
+# 🔹 Project-Specific Outputs (Generated at Runtime)
+# ─────────────────────────────────────────────────────
+# Evolved wordlists (keep sample_seed.txt instead)
+words.txt
+output_*.txt
+evolved_*.txt
+results/
+logs/
+*.log
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+*.bak
+
+# ─────────────────────────────────────────────────────
+# 🔹 Sensitive / Local Config (Optional)
+# ─────────────────────────────────────────────────────
+config_local.py
+*.secret
+.env.local
+credentials.json
+'@ | Out-File -Encoding UTF8 .gitignore
